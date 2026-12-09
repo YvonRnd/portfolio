@@ -1,0 +1,129 @@
+{
+  "nav": {
+    "services": "Services",
+    "work": "Projets",
+    "about": "À propos",
+    "contact": "Contact",
+    "menu": "Menu"
+  },
+  "hero": {
+    "badge": "Disponible pour de nouveaux projets",
+    "eyebrow": "Tantely Yvon · Développeur Full-Stack & UI/UX Designer",
+    "title_line1": "Je transforme vos",
+    "title_line2": "idées en solutions",
+    "title_accent": "digitales.",
+    "subtitle": "Je conçois et développe des sites web, applications sur mesure et interfaces modernes. Du design à la mise en production, je donne vie à vos projets avec créativité et précision.",
+    "cta_primary": "Parlons de votre projet",
+    "cta_secondary": "Découvrir mes réalisations",
+    "scroll": "Défiler",
+    "whatsapp_msg": "Bonjour Tantely, j'ai découvert votre portfolio et je souhaiterais discuter avec vous d'un projet digital."
+  },
+  "services": {
+    "eyebrow": "Ce que je fais",
+    "title": "Un design soigné, un code solide.",
+    "subtitle": "Tout ce dont ton projet a besoin pour exister en ligne et convaincre.",
+    "items": [
+      {
+        "title": "Sites web & landing pages",
+        "text": "Je crée des sites web modernes et responsives, des sites vitrines, portfolios et landing pages pour valoriser votre activité et attirer de nouveaux clients."
+      },
+      {
+        "title": "Applications web sur mesure",
+        "text": "Je développe des applications web personnalisées, des outils de gestion, tableaux de bord, plateformes de réservation et solutions adaptées à vos besoins."
+      },
+      {
+        "title": "Design UI/UX & optimisation",
+        "text": "Je conçois des interfaces intuitives, des maquettes Figma et des prototypes. Je modernise également les sites existants en améliorant leur design, leurs performances et leur expérience utilisateur."
+      },
+      
+      {
+        "title": "Développement mobile",
+        "text": "Je conçois des applications mobiles Android et iOS : gestion, réservation, commerce et solutions connectées à des API ou à Firebase."
+      }
+    ]
+  },
+  "work": {
+    "eyebrow": "Réalisations",
+    "title": "Projets sélectionnés",
+    "subtitle": "Des projets que j'ai conçus et codés moi-même. Le code est sur GitHub.",
+    "view": "Voir sur GitHub",
+    "status_github": "Sur GitHub",
+    "status_local": "En local",
+    "all_github": "Tous mes projets sur GitHub",
+    "next_kicker": "Et si c'était le prochain ?",
+    "next_title": "Peut-être que la prochaine, c'est ton application.",
+    "next_text": "Parle-moi de ton idée : on la transforme en un produit soigné, de la maquette à la mise en ligne.",
+    "next_cta": "Parlons-en"
+  },
+"about": {
+  "eyebrow": "À propos",
+  "title": "Je transforme vos idées en solutions digitales.",
+  "intro": "Je suis Tantely Yvon, développeur Full-Stack et UI/UX Designer. J'accompagne les entrepreneurs, startups et entreprises dans la création de leurs solutions digitales. Du site web professionnel à l'application métier, en passant par les applications mobiles et les interfaces sur mesure, je conçois des expériences modernes, intuitives et adaptées à vos besoins. J'associe design, développement frontend et backend pour transformer vos idées en produits fonctionnels, avec une attention particulière portée à la qualité, aux performances et à l'expérience utilisateur.",
+  "strengths_title": "Pourquoi travailler avec moi ?",
+  "strengths": [
+    {
+      "title": "Design + développement",
+      "text": "De la conception UI/UX au développement, je vous accompagne à chaque étape avec une vision cohérente de votre projet."
+    },
+    {
+      "title": "Solutions sur mesure",
+      "text": "Sites web, applications métier et solutions mobiles conçus selon vos objectifs, vos besoins et ceux de vos utilisateurs."
+    },
+    {
+      "title": "Qualité et performance",
+      "text": "Des interfaces responsive, un code structuré et des solutions pensées pour être fiables, rapides et évolutives."
+    },
+    {
+      "title": "Collaboration transparente",
+      "text": "Un suivi régulier, des échanges simples et une collaboration flexible pour faire avancer votre projet en toute confiance."
+    }
+  ],
+    "toolbox": "Ma boîte à outils",
+    "photo_hint": "Ta photo ici"
+  },
+  
+  "process": {
+    "eyebrow": "Ma méthode",
+    "title": "De votre idée à une solution concrète",
+    "subtitle": "Un accompagnement structuré et transparent à chaque étape de votre projet digital.",
+    "steps": [
+      {
+        "title": "Découverte & stratégie",
+        "text": "Nous échangeons sur votre projet, vos objectifs, votre public cible et votre budget afin de définir une solution adaptée à vos besoins."
+      },
+      {
+        "title": "Conception & design",
+        "text": "Je conçois la structure et les maquettes de votre projet, puis nous validons ensemble l'apparence et les fonctionnalités avant le développement."
+      },
+      {
+        "title": "Développement & tests",
+        "text": "Je transforme les maquettes en une solution fonctionnelle, responsive et performante, avec des points réguliers pour suivre l'avancement."
+      },
+      {
+        "title": "Livraison & accompagnement",
+        "text": "Après les tests et les dernières corrections, je mets votre projet en ligne et vous accompagne pour sa prise en main."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Travaillons ensemble",
+    "text": "Un projet, une idée, une question ? Écris-moi, je réponds rapidement.",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "availability": "Disponible pour des missions freelance"
+  },
+  "footer": {
+    "tagline": "Je conçois et je développe des expériences web soignées, rapides et mémorables.",
+    "navigate": "Navigation",
+    "connect": "Me retrouver",
+    "rights": "Tous droits réservés.",
+    "built": "Conçu et codé avec React & TypeScript.",
+    "top": "Haut de page"
+  },
+  "theme": { "toggle": "Changer de thème" },
+  "lang": { "switch": "Changer de langue" },
+  "a11y": { "skip": "Aller au contenu" }
+}

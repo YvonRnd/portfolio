@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "services": "Services",
+    "work": "Work",
+    "about": "About",
+    "contact": "Contact",
+    "menu": "Menu"
+  },
+  "hero": {
+    "badge": "Available for new projects",
+    "eyebrow": "Tantely Yvon · Full-Stack Developer & UI/UX Designer",
+    "title_line1": "I turn your ideas",
+    "title_line2": "into meaningful",
+    "title_accent": "digital solutions.",
+    "subtitle": "I design and develop websites, custom applications and modern interfaces. From initial design to production, I bring your ideas to life with creativity and precision.",
+    "cta_primary": "Let's discuss your project",
+    "cta_secondary": "Explore my work",
+    "scroll": "Scroll",
+    "whatsapp_msg": "Hi Tantely, I discovered your portfolio and would like to discuss a digital project with you."
+  },
+  "services": {
+    "eyebrow": "What I do",
+    "title": "Polished design, solid code.",
+    "subtitle": "Everything your project needs to exist online and convince.",
+    "items": [
+      {
+        "title": "Websites & landing pages",
+        "text": "Fast, memorable pages that present your business and turn visitors into customers."
+      },
+      {
+        "title": "Custom web applications",
+        "text": "Business tools, dashboards and apps built around your needs, with React and TypeScript."
+      },
+      {
+        "title": "UI / UX design",
+        "text": "Figma mockups, prototypes and design systems: a clear, consistent, pleasant interface."
+      },
+      {
+        "title": "Redesign & optimisation",
+        "text": "I modernise an existing site: performance, accessibility, responsive layout and custom animations."
+      }
+    ]
+  },
+  "work": {
+    "eyebrow": "Work",
+    "title": "Selected projects",
+    "subtitle": "Projects I designed and coded myself. The code is on GitHub.",
+    "view": "View on GitHub",
+    "status_github": "On GitHub",
+    "status_local": "Local",
+    "all_github": "All my projects on GitHub",
+    "next_kicker": "What if it were next?",
+    "next_title": "Maybe the next one is your application.",
+    "next_text": "Tell me about your idea: we turn it into a polished product, from mockup to launch.",
+    "next_cta": "Let's talk"
+  },
+  "about": {
+  "eyebrow": "About me",
+  "title": "Turning your ideas into digital solutions.",
+  "intro": "I'm Tantely Yvon, a Full-Stack Developer and UI/UX Designer. I help entrepreneurs, startups and businesses bring their digital ideas to life. From professional websites and business applications to mobile apps and custom interfaces, I build modern, intuitive solutions tailored to your needs. By combining design, frontend and backend development, I turn ideas into functional digital products with a strong focus on quality, performance and user experience.",
+  "strengths_title": "Why work with me?",
+  "strengths": [
+    {
+      "title": "Design + Development",
+      "text": "From UI/UX design to development, I guide your project through every stage with a consistent vision."
+    },
+    {
+      "title": "Tailored Solutions",
+      "text": "Websites, business applications and mobile solutions designed around your goals and your users' needs."
+    },
+    {
+      "title": "Quality & Performance",
+      "text": "Responsive interfaces, clean code and solutions built to be reliable, fast and scalable."
+    },
+    {
+      "title": "Transparent Collaboration",
+      "text": "Regular updates, clear communication and a flexible workflow to keep your project moving forward."
+    }
+  ],
+    "toolbox": "My toolbox",
+    "photo_hint": "Your photo here"
+  },
+  "process": 
+  {
+    "eyebrow": "My Process",
+    "title": "From Your Idea to a Real Solution",
+    "subtitle": "A structured and transparent approach at every stage of your digital project.",
+    "steps": [
+      {
+        "title": "Discovery & Strategy",
+        "text": "We discuss your project, goals, target audience and budget to define a solution that fits your needs."
+      },
+      {
+        "title": "Planning & Design",
+        "text": "I create the structure and visual mockups of your project. We review and approve the design and features before development begins."
+      },
+      {
+        "title": "Development & Testing",
+        "text": "I turn the approved designs into a functional, responsive and high-performing solution, keeping you updated throughout the process."
+      },
+      {
+        "title": "Delivery & Support",
+        "text": "After testing and final adjustments, I deploy your project and help you get started with your new solution."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's work together",
+    "text": "A project, an idea, a question? Write to me, I reply quickly.",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "availability": "Available for freelance work"
+  },
+  "footer": {
+    "tagline": "I design and build polished, fast and memorable web experiences.",
+    "navigate": "Navigate",
+    "connect": "Find me",
+    "rights": "All rights reserved.",
+    "built": "Designed and coded with React & TypeScript.",
+    "top": "Back to top"
+  },
+  "theme": { "toggle": "Toggle theme" },
+  "lang": { "switch": "Switch language" },
+  "a11y": { "skip": "Skip to content" }
+}

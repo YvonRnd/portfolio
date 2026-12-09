@@ -1,0 +1,136 @@
+.footer {
+  position: relative;
+  overflow: hidden;
+  margin-top: 4rem;
+  border-top: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter: blur(14px);
+  padding-top: 4rem;
+}
+
+.grid {
+  display: grid;
+  gap: 2.5rem;
+}
+@media (min-width: 800px) {
+  .grid {
+    grid-template-columns: 1.5fr 0.7fr 1fr;
+  }
+}
+
+.brand p {
+  margin: 1.2rem 0 1.4rem;
+  color: var(--muted);
+  max-width: 36ch;
+}
+
+.socials {
+  display: flex;
+  gap: 0.6rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.socials a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  font-size: 1.15rem;
+  transition:
+    background 0.25s,
+    color 0.25s,
+    transform 0.25s,
+    border-color 0.25s;
+}
+.socials a:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  transform: translateY(-4px) rotate(-6deg);
+}
+
+.grid h4 {
+  margin: 0 0 1rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+.links a {
+  transition:
+    color 0.2s,
+    padding-left 0.25s;
+}
+.links a:hover {
+  color: var(--accent);
+  padding-left: 6px;
+}
+
+.giant {
+  margin-top: 3rem;
+  text-align: center;
+  font-weight: 700;
+  font-size: clamp(2.6rem, 12.2vw, 12rem);
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+  color: transparent;
+  -webkit-text-stroke: 1.5px color-mix(in srgb, var(--fg) 22%, transparent);
+  background: linear-gradient(90deg, var(--accent), var(--accent-2), var(--accent));
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: flow 8s linear infinite;
+  user-select: none;
+}
+@keyframes flow {
+  to {
+    background-position: 200% center;
+  }
+}
+
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.6rem 2rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  transition:
+    border-color 0.2s,
+    color 0.2s;
+}
+.top:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+@media (max-width: 700px) {
+  .built {
+    display: none;
+  }
+}
